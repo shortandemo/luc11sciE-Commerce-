@@ -1,0 +1,76 @@
+.signinframe > label{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+body {
+ justify-content: center;
+ align-items: center;
+ height: 100vh;
+ background: #f4f4f4;
+  background-image: url(bck.jpg) ;
+  background-size: cover;
+  background-color: darkslategray; 
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.signinframe {
+ background: #6d6d6d;
+ box-shadow: 0 4px 10px rgba(253, 230, 230, 0.1);
+  width: 360px;
+   margin: 100px auto;
+   padding: 23px 20px;
+   align-content: center;
+    font-weight: 550;
+    border-radius: 5px;
+}
+
+.signinform {
+ box-sizing : border-box;
+  width: 100%;
+  padding: 10px;
+  font-size: 11pt;
+  margin-bottom: 20px;
+ border-radius: 5px;
+ border: 1px solid #3f3f3f;
+}
+
+.signinbutton {
+ width: 100%;
+ padding: 10px;
+ background: #4CAF50;
+ color: white;
+ border: none;
+ border-radius: 5px;
+ cursor: pointer;
+}
+
+.singinbutton:hover {
+ background: #45a049;
+}
+
+.error {
+ color: red;
+ text-align: center;
+}
+
+.banner {
+  background-image: url(raccoon.jpg); /* your banner image here */
+  background-size: cover;
+  background-position: center;
+  height: 230px;
+  display: cover;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+}
+
+header {
+ background: #343a40;
+ color: #fff;
+ padding: 4px 20px;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ height: 40px;
+}
